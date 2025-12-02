@@ -1,0 +1,10 @@
+.instance-selector {
+  width: 100%;
+}
+
+.instance-selector .loading {
+  padding: 12px;
+  text-align: center;
+  color: #888;
+  font-style: italic;
+}
