@@ -117,7 +117,7 @@ Step Functions State Machine Starts
 | **DynamoDB** (optional) | Execution history tracking | On-demand billing |
 
 ### Region
-- **Fixed Region:** `us-east-1` (no multi-region support needed)
+- **Fixed Region:** `us-east-1`
 
 ## Infrastructure Components
 
@@ -206,7 +206,7 @@ GET /instances
 **Execution Input Example:**
 ```json
 {
-  "instanceId": "aaaaaaaa-bbbb-cccc-dddd-eeeeeeeeeeee",
+  "instanceId": "connect-instance-id-here",
   "hoursOfOperation": {
     "name": "Business Hours - Sales",
     "description": "Mon-Fri 9am-5pm EST",
